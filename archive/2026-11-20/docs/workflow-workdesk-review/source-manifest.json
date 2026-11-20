@@ -1,0 +1,127 @@
+{
+  "reviewDate": "2026-11-18",
+  "codeRepository": "hossein-aghaie/sfp24-platform",
+  "head": "75b46883c9ff4f3101dde62fae261dfacabf4720",
+  "localMain": "df32affcebd20fc1494dade2323356ad334152b3",
+  "workingTreeDirty": true,
+  "files": [
+    {
+      "path": "apps/api/src/platform/identity/access.ts",
+      "sha256": "ccef3e0bc2c08d51a62f3233e372610518b7f419eee66e7bb7823264282094a6"
+    },
+    {
+      "path": "apps/api/src/platform/identity/permission-catalog.ts",
+      "sha256": "5a4d55ea332421675ee09ef3dd35db95a0448205f704b08d05cd4c10c846241b"
+    },
+    {
+      "path": "apps/api/src/platform/storage/tenant-storage.ts",
+      "sha256": "088c256d40021b50fea09f760dd117e0ebcbe032a8418264cc500cf094e59b5a"
+    },
+    {
+      "path": "apps/api/migrations/postgres/001-control.sql",
+      "sha256": "a24bce43db50c3385cec1abb216983e6c6bcdad8e94b85bc437d3d150bee32eb"
+    },
+    {
+      "path": "apps/api/migrations/postgres/001-tenant.sql",
+      "sha256": "8ecdd439ed67ac17bed46a837d7a2f6d9df9513b8d84953182885a96ff56e6bd"
+    },
+    {
+      "path": "apps/api/src/operations/desk-assignments.ts",
+      "sha256": "51913d515e03af56b4c94f807c537eb2ecb14097ddde8865f2a8349d7911f93f"
+    },
+    {
+      "path": "apps/api/src/operations/workspaces.ts",
+      "sha256": "880b084d83cbf2bda64fdc9499bbcd756eedef6433a9f2b84c12ca74bcbe1a36"
+    },
+    {
+      "path": "apps/api/src/operations/http.ts",
+      "sha256": "dfce3d78a61e4422b070c550a4bf5bf114822c2794a6f09aca7c45829fc00287"
+    },
+    {
+      "path": "apps/api/src/operations/data-parameters.ts",
+      "sha256": "a5ae4592e53beeec0a21951141fd463cf1a054ec3982bd979beed3d8d03d63e6"
+    },
+    {
+      "path": "apps/api/src/operations/production/parameter-inputs.ts",
+      "sha256": "5cac4b7d9ba42208e0d15a782c9539834cdb399645485fa21770aad01ad9d2c2"
+    },
+    {
+      "path": "apps/api/src/telemetry/input-definitions.ts",
+      "sha256": "943b6039407fe0addd1e3888de8a0fe15f4b24d5a62cff93c9779875b9632884"
+    },
+    {
+      "path": "apps/api/src/telemetry/http.ts",
+      "sha256": "178da3ae9c256e2e762641a4b67e890e7a5177145520b88df4b161604aab4600"
+    },
+    {
+      "path": "apps/api/src/telemetry/management.ts",
+      "sha256": "435175c0d66348e978bb611bb81931e244d6ce3af08ea52afb26b5ac5c708b6b"
+    },
+    {
+      "path": "apps/api/src/data-hub/http.ts",
+      "sha256": "5359a1c06369ee27bb190cc55ef3d393b201a38f42954abe5297c49acc3f889c"
+    },
+    {
+      "path": "apps/api/src/data-hub/adapters.ts",
+      "sha256": "7cffff9f8e02678073bde320b0fd8cb62966c91281b38f719be7738fd1dcdaa1"
+    },
+    {
+      "path": "apps/web/src/company/definition-catalog.ts",
+      "sha256": "9338afaa9ee33c2aefec6a0fc2f145aea630a0275c5a57237dcec5a0d08d52df"
+    },
+    {
+      "path": "apps/web/src/company/desk-studio-model.ts",
+      "sha256": "cfb12b916b438669e52ff3f142c6575ad89400fdc6a423f3f4a2f0a6dacb6857"
+    },
+    {
+      "path": "apps/web/src/company/AssignedDesk.vue",
+      "sha256": "9c75ec701af8b8c3f945431f22daaa755f464f48229b3e52a40ba2666ea03ca5"
+    },
+    {
+      "path": "apps/web/src/company/resource-inputs.ts",
+      "sha256": "04fbcfbf1a6221f0bd915a9ea707643f1517b3b68611c7fbd13ec47809ddf141"
+    },
+    {
+      "path": "apps/web/src/company/shift-range.ts",
+      "sha256": "c955809721345caad823b28077ef34f91cdc9e2326c855404fac8c06e077e4b8"
+    },
+    {
+      "path": "apps/web/src/company/data-expression.ts",
+      "sha256": "6973e9da8ed4687637b389862617436ae7a57838e4db65df43765097a963cbb2"
+    },
+    {
+      "path": "apps/web/src/workflow/WorkflowStudio.vue",
+      "sha256": "480ece4cf44ef3fccdfb5c0ab47f6b1bcba5121ef88114bcf66007c48385584c"
+    },
+    {
+      "path": "apps/web/src/workflow/WorkflowWorkspace.vue",
+      "sha256": "dff9707adcac7db1b6e0de1bf5c72fcaff299d1d99ce7d881542677fc40640fa"
+    },
+    {
+      "path": "apps/web/src/workflow/WorkflowRuntimeDiagram.vue",
+      "sha256": "e4c4b5c6f97205340c074ff357da2846dcb20e06861a26f212eb5d16103ae02c"
+    },
+    {
+      "path": "apps/web/src/workflow/diagram-view.ts",
+      "sha256": "2134c668d62728dc76f4fe8f37d49adf09db641dcf6e810a91f46a92c5b2e86b"
+    },
+    {
+      "path": "apps/web/src/workflow/file-reference.ts",
+      "sha256": "07274dd1962e9ebf327994b712f0422ebe77e7729dd5db5e2cb0adabd660ab30"
+    },
+    {
+      "path": "tools/control/README.md",
+      "sha256": "e346f2348be9e3066710348f66fcea47eef753ebdd65de8211b31531f9c0400b"
+    },
+    {
+      "path": "package.json",
+      "sha256": "acee88077005476556cda9fb28257f1229be2b1e2beccafac06f08e479208da5"
+    },
+    {
+      "path": "workflows/templates/maintenance-pilot/Factory_Maintenance.bpmn",
+      "sha256": "eb5f4bba399530a0be577983ea24333fc73331fabd9008bcf6f4ae164894c0cc"
+    }
+  ],
+  "baselineReference": "commit:75b46883c9ff4f3101dde62fae261dfacabf4720",
+  "context": "historical-code-review"
+}
