@@ -7,7 +7,7 @@
 ## از کجا شروع کنیم؟
 
 - [سؤال‌های فعلی دربارهٔ ورکفلو، هسته، کارتابل و برنامه‌ریزی](01-workflow-questions.md): صورت مسئله و سناریوی نمونه برای بررسی مالک؛ بدون پاسخ یا تصمیم معماری.
-- [پوشهٔ بررسی جاری](01-workdesk-workflow-runtime/): پوشهٔ شمارهٔ ۱، مرتبط با برنچ <bdi dir="ltr">codex/workdesk-workflow-runtime</bdi>. فعلاً خالی است.
+- [پوشهٔ بررسی جاری](01-workdesk-workflow-runtime/): پوشهٔ شمارهٔ ۱، مرتبط با برنچ <bdi dir="ltr">codex/workdesk-workflow-runtime</bdi>. [پاسخ پیشنهادی هشت‌بندی معماری](01-workdesk-workflow-runtime/01-proposed-core-workspace-architecture.md) در این پوشه قرار دارد.
 - [آرشیو ۲۰ نوامبر ۲۰۲۶](archive/2026-11-20/): اسناد و بررسی‌های قبلی، همراه با [متن قبلی README](archive/2026-11-20/README-before-reorganization.md).
 
 ## وضعیت اسناد
