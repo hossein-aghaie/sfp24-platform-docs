@@ -6,6 +6,7 @@
 
 ## از کجا شروع کنیم؟
 
+- [تعریف چالش و پاسخ پیشنهادی محیط‌های کاری قابل پیکربندی — نسخهٔ ۰٫۴](02-configurable-workspaces/01-challenge-and-proposed-solution.fa.md): سند پژوهشی مستقل برای بررسی و نقد، نه تصمیم مصوب؛ [بخش اول — تعریف چالش](02-configurable-workspaces/01-challenge-and-proposed-solution.fa.md#part-1) | [بخش دوم — پاسخ پیشنهادی به چالش](02-configurable-workspaces/01-challenge-and-proposed-solution.fa.md#part-2).
 - [سؤال‌های فعلی دربارهٔ ورکفلو، هسته، کارتابل و برنامه‌ریزی](01-workflow-questions.md): صورت مسئله و سناریوی نمونه برای بررسی مالک؛ بدون پاسخ یا تصمیم معماری.
 - [پوشهٔ بررسی جاری](01-workdesk-workflow-runtime/): پوشهٔ شمارهٔ ۱، مرتبط با برنچ <bdi dir="ltr">codex/workdesk-workflow-runtime</bdi>. [پاسخ پیشنهادی هشت‌بندی معماری](01-workdesk-workflow-runtime/01-proposed-core-workspace-architecture.md) در این پوشه قرار دارد.
 - [آرشیو ۲۰ نوامبر ۲۰۲۶](archive/2026-11-20/): اسناد و بررسی‌های قبلی، همراه با [متن قبلی README](archive/2026-11-20/README-before-reorganization.md).
