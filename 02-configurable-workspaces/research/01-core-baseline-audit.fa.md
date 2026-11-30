@@ -44,13 +44,13 @@
 
 ### ۳٫۲. Desk persistence واقعی است، اما Widget Catalog ثابت است
 
-- [`apps/api/src/operations/desk-assignments.ts`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/api/src/operations/desk-assignments.ts) تعریف میز را در `company_work_desks` با JSON و Version ذخیره و آرشیو می‌کند.
-- همان سرویس میزها را به شناسه کاربر متصل می‌کند؛ `deskIds` و `primaryDeskId` در سیاست Workspace کاربر نگهداری می‌شوند. تغییرها Audit می‌شوند و کنترل Version Conflict دارند.
+- [`DeskStudioPreview.vue`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/web/src/company/DeskStudioPreview.vue) از API واقعی `GET/PUT /company/desks` استفاده می‌کند؛ بنابراین ساخت، ذخیره و آرشیو تعریف میز صرفاً Local Storage یا Mock نیست.\n- [`apps/api/src/operations/desk-assignments.ts`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/api/src/operations/desk-assignments.ts) تعریف میز را در `company_work_desks` با JSON و Version ذخیره و آرشیو می‌کند.
+- [`UserDeskAssignment.vue`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/web/src/company/UserDeskAssignment.vue) و API همان سرویس میزها را مستقیماً به شناسه کاربر متصل می‌کنند؛ `deskIds` و `primaryDeskId` در سیاست Workspace کاربر نگهداری می‌شوند. تغییرها Audit می‌شوند و کنترل Version Conflict دارند. این مسیر انتساب مستقیم به حساب است؛ Audienceهای تعریف میز در کد، گروه کاری واقعی را هدف نمی‌گیرند.
 - جدول‌های `company_work_desks` و `company_user_workspaces` در [`001-control.sql`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/api/migrations/postgres/001-control.sql) تعریف شده‌اند.
 - در مقابل، [`desk-studio-model.ts`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/web/src/company/desk-studio-model.ts) Widgetها، Templateها و Audienceها را در کد ثابت تعریف می‌کند. اعتبارسنجی سرور نیز `validAssignedDesk` را از همین مدل وارد می‌کند؛ بنابراین شناسه Widget و Template دلخواه پذیرفته نمی‌شود.
-- تعریف میز فعلی شامل `widgets`، `audiences`، `scope`، `equipment` و `capture` است؛ این مدل هنوز Schema عمومی فرم، Binding، شرط زمینه، منبع داده، رخداد، KPI یا منشأ تولید جزء را بیان نمی‌کند.
+- تعریف میز فعلی شامل `widgets`، `audiences`، `scope`، `equipment` و `capture` است؛ اما Audienceها در `deskAudiences` با چند گروه نمونه ثابت تعریف شده‌اند و به `work_groups` یا اعضای واقعی وصل نیستند. `scope`، `equipment` و `capture` در `DeskExperiencePreview.vue` برای شبیه‌سازی تجربه به کار می‌روند؛ نمونه پیش‌نمایش، عملیات واقعی ثبت تولید یا اجرای کار را اثبات نمی‌کند. این مدل هنوز Schema عمومی فرم، Binding، شرط زمینه، منبع داده، رخداد، KPI یا منشأ تولید جزء را بیان نمی‌کند.
 
-**نتیجه:** گزاره «هیچ زیرساخت میز قابل ذخیره‌ای وجود ندارد» نادرست است؛ ذخیره و انتساب وجود دارد. گزاره «مدیر می‌تواند هر Workspace را آزادانه بسازد» نیز با سورس فعلی اثبات نمی‌شود. مسئله اصلی فاصله میان persistence میز و عمومی‌بودن تعریف اجزای آن است.
+**نتیجه:** گزاره «هیچ زیرساخت میز قابل ذخیره‌ای وجود ندارد» نادرست است؛ ساخت و ذخیره از API واقعی انجام می‌شود و انتساب مستقیم به کاربر نیز وجود دارد. در مقابل، Audience به گروه واقعی متصل نیست، تخصیص در مسیر بررسی‌شده کاربرمحور است و اجزا/قالب‌ها ثابت‌اند. محتوای پیش‌نمایش میز نیز باید از عملیات واقعی تفکیک شود. بنابراین مدیر می‌تواند میزهای مبتنی بر کاتالوگ موجود بسازد، اما ساخت آزاد هر Workspace یا تعریف اجزای جدید توسط شرکت هنوز اثبات نمی‌شود.
 
 ### ۳٫۳. مجوز و ماژول دو محور جدا اما به‌هم‌وابسته‌اند
 
@@ -89,7 +89,7 @@
 
 - [`WorkflowWorkspace.vue`](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/web/src/workflow/WorkflowWorkspace.vue) وضعیت رکوردها، نسخه‌ها، پرونده‌ها و انتشار آزمایشی را با کلید `sfp24.workflow.preview` در Local Storage مرورگر نگهداری می‌کند.
 - این UI از `bpmn-js` و Token Simulation استفاده می‌کند و فایل‌های BPMN را می‌خواند؛ اجرای «Run/Stop» در این صفحه وضعیت نسخه پیش‌نمایش را تغییر می‌دهد.
-- فایل‌های BPMN در `workflows/templates/` وجود دارند، اما در این ممیزی سرویس اجرایی Workflow در مسیرهای API/Services پیدا نشد؛ فقط وجود فایل مدل و UI برای اثبات موتور اجرایی، ایجاد User Task واقعی یا تحویل آن به حساب کاربر کافی نیست.
+- فایل‌های BPMN در `workflows/templates/` وجود دارند، اما در درخت Commit بررسی‌شده، مسیر `services/workflow` یا `apps/api/src/workflow` وجود نداشت؛ مسیرهای اجرایی موجود در `services/` شامل Ingest هستند. فقط وجود فایل مدل و UI برای اثبات موتور اجرایی، ایجاد User Task واقعی یا تحویل آن به حساب کاربر کافی نیست. این نتیجه محدود به Commit و درخت بررسی‌شده است.
 - README چک‌پوینت ۰۵ نیز Templateهای نگهداری را طرح فرایند معرفی می‌کند، نه اجرای زنده تأییدشده.
 
 **نتیجه:** امکان طراحی BPMN در محصول وجود دارد، اما نباید از آن نتیجه گرفت که Workflow اکنون UI را تولید می‌کند یا وظایفش به کارتابل واقعی متصل‌اند. این یک شکاف مهم برای تحقیق معماری است، نه دلیلی برای کنارگذاشتن BPMN.
@@ -101,6 +101,19 @@
 - گزارش چک‌پوینت ۰۵ هشدار می‌دهد بازگشت کد به‌تنهایی دیتابیس ارتقایافته را به نسخه قبلی برنمی‌گرداند و بازیابی کامل میان چند دیتابیس/فایل آزمایش نشده است.
 
 **نتیجه:** تغییر هسته ممکن و در مسیر توسعه قبلی سابقه‌دار است، اما باید با طرح Migration، سازگاری نسخه، نگهداری سوابق، بازگشت عملیاتی و آزمون داده انجام شود. «قابل بازطراحی بودن» به معنی «کم‌ریسک بودن تغییر» نیست.
+
+
+
+### ۳٫۹. UI میز کاری: ذخیره واقعی، تجربه اجرایی نمایشی
+
+بررسی تکمیلی سه فایل فرانت‌اند، مرز دقیق‌تری را نشان داد:
+
+- `DeskStudioPreview.vue` کاتالوگ را از API می‌خواند و ذخیره/آرشیو را از طریق API انجام می‌دهد؛ پس خود تعریف Desk واقعاً در سرور ذخیره می‌شود.
+- `UserDeskAssignment.vue` میزها را به یک شناسه کاربر تخصیص می‌دهد و میز شروع را مشخص می‌کند.
+- `DeskExperiencePreview.vue` اجزای میز را برای اپراتور شبیه‌سازی می‌کند؛ فرم تولید، توقف، پاسخ یا کار در این صفحه به‌عنوان تجربه نمونه نمایش داده می‌شود و از این صفحه به‌تنهایی نمی‌توان ثبت عملیاتی در سرویس تولید یا گردش‌کار را نتیجه گرفت.
+- گروه‌های Audience در مدل فعلی چند شناسه ثابت نمونه‌اند؛ مسیر اتصال آنها به گروه‌های واقعی `work_groups` در کدهای بررسی‌شده مشاهده نشد. در نتیجه «تعریف میز برای گروه» و «تخصیص میز به حساب کاربر» هنوز دو سطح هم‌ارز و متصل نیستند.
+
+این یافته شکاف مهمی را دقیق می‌کند: پلتفرم هم‌اکنون توانایی ذخیره و انتساب تعریف Desk را دارد؛ اما Runtime عمومی برای اجرای Componentهای قابل توسعه و Binding به سرویس‌های عملیاتی، و همچنین انتساب مبتنی بر گروه/مسئولیت/شرط زمینه، باید جداگانه بررسی و طراحی شود.
 
 ## ۴. نتیجه معماری در این مرحله
 
