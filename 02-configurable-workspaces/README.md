@@ -16,6 +16,7 @@
 - [گزارش ممیزی و برنامه بازنگری مرحله‌ای](research/00-challenge-audit.fa.md)
 - [ممیزی خط مبنای سورس واقعی SFP24](research/01-core-baseline-audit.fa.md): بررسی Workspace، Desk، مجوز، هویت، زمان‌بندی، Data Hub و BPMN در Commit مشخص محصول: شامل یافته‌های ساختاری، سناریوهای تکمیلی و ممیزی هر دو سند پیشنهادی.
 - [ردیابی مسیرهای اجرایی هسته](research/02-core-execution-traces.fa.md): مسیر UI، API، مجوز، ذخیره، منبع داده و زمینه
+- [چرخه داده و عملیات و ماتریس شواهد ۲۵ نیازمندی](research/03-core-data-lifecycle-and-coverage.fa.md)
 - [نمونه‌های تعاملی](prototypes/README.fa.md): شبیه‌سازی‌های مستقل و محدود برای بررسی رفتار؛ نه پیاده‌سازی عملیاتی.
 
 ## مسیر تحقیق
