@@ -4,6 +4,8 @@
 
 ## ۱. تعریف، تخصیص و مصرف Desk
 
+![مسیر تعریف و تخصیص میز](../assets/desk-execution.svg)
+
 ```mermaid
 flowchart TD
  A[DeskStudioPreview] --> B[PUT company/desks]
