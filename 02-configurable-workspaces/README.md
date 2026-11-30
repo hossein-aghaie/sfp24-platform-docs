@@ -21,6 +21,7 @@
 - [تحقیق بیرونی ۰۱ — مدل اطلاعات و Metadata](research/05-external-data-models.fa.md)
 - [تحقیق بیرونی ۰۲ — تکامل مدل، رابطه و امنیت](research/06-external-schema-evolution.fa.md)
 - [تحقیق بیرونی ۰۳ — مدل رابط و ترکیب اجزا](research/07-external-ui-composition.fa.md)
+- [تحقیق بیرونی ۰۴ — تولید اولیه و اجرای رابط](research/08-external-ui-runtime.fa.md)
 - [نمونه‌های تعاملی](prototypes/README.fa.md): شبیه‌سازی‌های مستقل و محدود برای بررسی رفتار؛ نه پیاده‌سازی عملیاتی.
 
 ## مسیر تحقیق
