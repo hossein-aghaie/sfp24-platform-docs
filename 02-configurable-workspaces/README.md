@@ -18,6 +18,7 @@
 - [ردیابی مسیرهای اجرایی هسته](research/02-core-execution-traces.fa.md): مسیر UI، API، مجوز، ذخیره، منبع داده و زمینه
 - [چرخه داده و عملیات و ماتریس شواهد ۲۵ نیازمندی](research/03-core-data-lifecycle-and-coverage.fa.md)
 - [جمع‌بندی ممیزی هسته و مرزهای تحقیق](research/04-core-audit-boundaries.fa.md)
+- [تحقیق بیرونی ۰۱ — مدل اطلاعات و Metadata](research/05-external-data-models.fa.md)
 - [نمونه‌های تعاملی](prototypes/README.fa.md): شبیه‌سازی‌های مستقل و محدود برای بررسی رفتار؛ نه پیاده‌سازی عملیاتی.
 
 ## مسیر تحقیق
