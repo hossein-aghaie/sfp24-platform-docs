@@ -29,6 +29,8 @@ flowchart TD
 
 ## ۲. چرخه ثبت عملیات بدون BPMN
 
+![چرخه ثبت و اصلاح گزارش](../assets/production-lifecycle.svg)
+
 [ProductionService.create/update/submit](https://github.com/hossein-aghaie/sfp24-platform/blob/19e7678f73351253adb7191a40b11b0cede967ea/apps/api/src/operations/production/service.ts#L624-L795) نمونه واقعی چرخه مستقل از موتور فرایند است:
 
 ```mermaid
